@@ -1,0 +1,101 @@
+┌─────────┬─────────────────────────────────────────────────────────────────────────────────────────────────────┬────────────────────┐
+│ (index) │                                                value                                                │        type        │
+├─────────┼─────────────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────┤
+│    0    │                                                '\n'                                                 │     'NewLine'      │
+│    1    │                                  ' Superscript Standard Library\r'                                  │     'Comment'      │
+│    2    │                                                '\n'                                                 │     'NewLine'      │
+│    3    │                                    ' const Namespace SSSL = {\r'                                    │     'Comment'      │
+│    4    │                                                '\n'                                                 │     'NewLine'      │
+│    5    │                                '     const Namespace compiler = {\r'                                │     'Comment'      │
+│    6    │                                                '\n'                                                 │     'NewLine'      │
+│    7    │                      "         Type BaseSymbol = this.match(/'.'|'\\\\.'/)\r"                       │     'Comment'      │
+│    8    │                                                '\n'                                                 │     'NewLine'      │
+│    9    │                        "         Type BaseStr = this.match(/'.+'|'\\.+'/)\r"                        │     'Comment'      │
+│   10    │                                                '\n'                                                 │     'NewLine'      │
+│   11    │                        "         Type BaseNum = this.match(/'.+'|'\\.+'/)\r"                        │     'Comment'      │
+│   12    │                                                '\n'                                                 │     'NewLine'      │
+│   13    │                        "         Type BaseStr = this.match(/'.+'|'\\.+'/)\r"                        │     'Comment'      │
+│   14    │                                                '\n'                                                 │     'NewLine'      │
+│   15    │                                 '         Type ThisInterface = {\r'                                 │     'Comment'      │
+│   16    │                                                '\n'                                                 │     'NewLine'      │
+│   17    │                                           '         }\r'                                            │     'Comment'      │
+│   18    │                                                '\n'                                                 │     'NewLine'      │
+│   19    │                                             '     }\r'                                              │     'Comment'      │
+│   20    │                                                '\n'                                                 │     'NewLine'      │
+│   21    │                                     '     this.global = true\r'                                     │     'Comment'      │
+│   22    │                                                '\n'                                                 │     'NewLine'      │
+│   23    │                   ' Type Bool = this.value == "true" || this.value == "false"\r'                    │     'Comment'      │
+│   24    │                                                '\n'                                                 │     'NewLine'      │
+│   25    │                                               'Type'                                                │    'Identifier'    │
+│   26    │                                                'Any'                                                │    'Identifier'    │
+│   27    │                                                 '='                                                 │      'Equals'      │
+│   28    │                                               'true'                                                │    'Identifier'    │
+│   29    │                                                '\n'                                                 │     'NewLine'      │
+│   30    │                                               'Type'                                                │    'Identifier'    │
+│   31    │                                              'typeof'                                               │    'Identifier'    │
+│   32    │                                                 '('                                                 │    'OpenParen'     │
+│   33    │                                                'Unk'                                                │    'Identifier'    │
+│   34    │                                                 'x'                                                 │    'Identifier'    │
+│   35    │                                                 ')'                                                 │    'CloseParen'    │
+│   36    │                                                 '{'                                                 │    'OpenBrace'     │
+│   37    │                                                '\n'                                                 │     'NewLine'      │
+│   38    │                                              'return'                                               │ 'IdentifierReturn' │
+│   39    │                                                 '$'                                                 │  'BinaryOperator'  │
+│   40    │                                                 'x'                                                 │    'Identifier'    │
+│   41    │                                                '\n'                                                 │     'NewLine'      │
+│   42    │                                                 '}'                                                 │    'CloseBrace'    │
+│   43    │                                                '\n'                                                 │     'NewLine'      │
+│   44    │                             '     compiler.ThisInterface getThis() {\r'                             │     'Comment'      │
+│   45    │                                                '\n'                                                 │     'NewLine'      │
+│   46    │             '         Any value = ... // value variable is local and defined earlier\r'             │     'Comment'      │
+│   47    │                                                '\n'                                                 │     'NewLine'      │
+│   48    │                                        '         return {\r'                                        │     'Comment'      │
+│   49    │                                                '\n'                                                 │     'NewLine'      │
+│   50    │                                   '             value: value,\r'                                    │     'Comment'      │
+│   51    │                                                '\n'                                                 │     'NewLine'      │
+│   52    │                                '             type: $(this.value),\r'                                │     'Comment'      │
+│   53    │                                                '\n'                                                 │     'NewLine'      │
+│   54    │                             '             match: Bool (Type type) {\r'                              │     'Comment'      │
+│   55    │                                                '\n'                                                 │     'NewLine'      │
+│   56    │                           '                 return this.type == $type\r'                            │     'Comment'      │
+│   57    │                                                '\n'                                                 │     'NewLine'      │
+│   58    │                                         '             }\r'                                          │     'Comment'      │
+│   59    │                                                '\n'                                                 │     'NewLine'      │
+│   60    │                                           '         }\r'                                            │     'Comment'      │
+│   61    │                                                '\n'                                                 │     'NewLine'      │
+│   62    │                                             '     }\r'                                              │     'Comment'      │
+│   63    │                                                '\n'                                                 │     'NewLine'      │
+│   64    │                                '     Num numToString(Str input) {\r'                                │     'Comment'      │
+│   65    │                                                '\n'                                                 │     'NewLine'      │
+│   66    │                    '         const Type NumberString = this.match(/"[0-9]"/)\r'                     │     'Comment'      │
+│   67    │                                                '\n'                                                 │     'NewLine'      │
+│   68    │                         '         if($(input as Unk) == NumberString) {\r'                          │     'Comment'      │
+│   69    │                                                '\n'                                                 │     'NewLine'      │
+│   70    │                             '             return input as Unk as Num\r'                             │     'Comment'      │
+│   71    │                                                '\n'                                                 │     'NewLine'      │
+│   72    │                                        '         } else {\r'                                        │     'Comment'      │
+│   73    │                                                '\n'                                                 │     'NewLine'      │
+│   74    │ '             throw (`Could not convert {input} to a Num, because it did not match to a number`)\r' │     'Comment'      │
+│   75    │                                                '\n'                                                 │     'NewLine'      │
+│   76    │                                           '         }\r'                                            │     'Comment'      │
+│   77    │                                                '\n'                                                 │     'NewLine'      │
+│   78    │                                               ' } \r'                                               │     'Comment'      │
+│   79    │                                                '\n'                                                 │     'NewLine'      │
+│   80    │                         '     Type Arr extends compiler.BaseArr = this.c\r'                         │     'Comment'      │
+│   81    │                                                '\n'                                                 │     'NewLine'      │
+│   82    │                                               ' }\r'                                                │     'Comment'      │
+│   83    │                                                '\n'                                                 │     'NewLine'      │
+│   84    │                                           ' export SSSL'                                            │     'Comment'      │
+│   85    │                                                '\n'                                                 │     'NewLine'      │
+│   86    │                                                'Str'                                                │    'Identifier'    │
+│   87    │                                                 'x'                                                 │    'Identifier'    │
+│   88    │                                                 '='                                                 │      'Equals'      │
+│   89    │                                                 '2'                                                 │  'NumericLiteral'  │
+│   90    │                                                '\n'                                                 │     'NewLine'      │
+│   91    │                                                'Obj'                                                │    'Identifier'    │
+│   92    │                                                 'x'                                                 │    'Identifier'    │
+│   93    │                                                 '='                                                 │      'Equals'      │
+│   94    │                                                 '{'                                                 │    'OpenBrace'     │
+│   95    │                                                 '}'                                                 │    'CloseBrace'    │
+│   96    │                                                'EOF'                                                │       'EOF'        │
+└─────────┴─────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────┘

@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@babel/generator": "^7.29.7"
+  }
+}

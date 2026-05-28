@@ -1,0 +1,32 @@
+<digit> ::= [0-9]
+<integer> ::= <digit> | <integer> <digit>
+<num> ::= <integer> | "-" <integer> | <integer> "." <integer> | "-" <integer> "." <integer>
+
+<letter> ::= [A-Z] | [a-z]
+<validKeywordCharacter> ::= <letter> | "_"
+<keyword> ::= <validKeywordCharacter> | <keyword> <keyword> | <keyword> <digit> | <keyword> <digit> <keyword>
+
+<tab> ::= " " | "\n" | <tab> <tab>
+<air> ::= E | <tab>
+
+<expression> ::= <term> | <expression> "+" <term> | <expression> "-" <term>
+<term> ::= <factor> | <term> "" <factor> | <term> "/" <factor>
+<factor> ::= <num> | "(" <expression> ")"
+
+<variableDeclarator> ::= <keyword> | "const" <variableDeclarator> | "global" <variableDeclarator>
+<null> ::= "null"
+<void> ::= "void"
+<char> ::= <integer> | <tab> | <validKeywordCharacter> | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "" | "(" | ")" | "-" | "=" | "+" | "{" | "}" | "[" | "]" | ";" | ":" | "'" | "\"" | "\\" | "|" | "<" | ">" | "," | "." | "/" | "?"
+<str> ::= <char> | <str> <char>
+<unk> ::= <any>
+<any> ::= <null> | <void> | <char> | <str> | <num> | <unk> | <keyword>
+
+<assignment> ::= <variableDeclarator> <tab> <keyword> <air> "=" <air> <any>
+
+<line> ::= <ifStatement> | <assignment> ";"
+<code> ::= <line> | <code> <line> | <air>
+
+<booleanOperator> ::= "||" | "&&"
+<condition> ::= <condition> <air> <booleanOperator> <air> <condition> | <keyword> | "!" <air> <condition> | "(" <air> <condition> <air> ")"
+<else> ::= "else" <air> "{" <code> "}" | <air>
+<ifStatement> ::= "if" <air> "(" <air> <condition> <air> ")" <air> "{" <code> "}" <air> <else>
